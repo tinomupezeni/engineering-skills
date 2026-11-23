@@ -12,7 +12,7 @@ The roadmap is intentionally outcome-focused. Ideas are welcome through
 
 ## Later
 
-- Add portable checklists for performance and accessibility work.
+- Add a portable checklist for performance work.
 - Publish a searchable catalog of skills and bundles.
 - Add automated checks for example links and documented install commands.
 

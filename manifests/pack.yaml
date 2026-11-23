@@ -13,6 +13,8 @@ skills:
   - observability-correctness
   - security-boundaries
   - ai-behavioral-correctness
+  - accessibility-usability
+  - mobile-parity
 bundles:
   production-engineering-pack:
     includes: [engineering-baseline, issue-to-production, contract-integrity, deployment-truth, database-change-safety, configuration-parity, observability-correctness, security-boundaries]

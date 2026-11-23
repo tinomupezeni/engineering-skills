@@ -18,6 +18,11 @@ All notable changes to this project are documented here.
   `task-contract` and `engineering-baseline` gain a generalized
   declared-but-not-wired ("Potemkin component") completion check and
   boundary-value/sentinel-exhaustiveness acceptance criteria.
+- Add two new skills sourced from guides previously unmapped to any skill:
+  `accessibility-usability` (design-token contrast/distinctness, error-state
+  honesty, WCAG-level interaction rules) and `mobile-parity` (web/mobile
+  contract drift, and verifying parity tooling itself rather than trusting
+  its "no gaps found" result).
 
 ## [0.1.0] - 2026-10-17
 

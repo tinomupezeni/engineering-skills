@@ -64,6 +64,8 @@ matched to the failure mode.
 | `observability-correctness` | prove business outcomes, not only process uptime |
 | `security-boundaries` | verify identity, authorization, tenant scope, and replay controls |
 | `ai-behavioral-correctness` | validate routing, fallback, retrieval, and tool-using agents |
+| `accessibility-usability` | catch contrast/distinctness regressions and non-recoverable error states |
+| `mobile-parity` | keep web/mobile features and contracts aligned, and verify the parity tooling itself |
 
 Bundles combine related controls:
 

@@ -27,3 +27,7 @@ skills:
     sources: [7, 24]
   ai-behavioral-correctness:
     sources: [17, 21]
+  accessibility-usability:
+    sources: [12]
+  mobile-parity:
+    sources: [3]
