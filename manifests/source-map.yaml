@@ -1,14 +1,14 @@
 version: 1
 canonical_repository: tinomupezeni/SOFTWARE-ENGINEER
 canonical_path: Principal_Engineer/engineering-guides
-generated_from_commit: 40485a0
+generated_from_commit: 79107a89e7cb88ab0e0f02f0bb8ab12efb47ff49
 skills:
   engineering-baseline:
-    sources: [19, 20, 16]
+    sources: [19, 20, 16, 1]
   task-contract:
-    sources: [20]
+    sources: [20, 1]
   agent-delegation:
-    sources: [16]
+    sources: [16, 7]
   issue-to-production:
     sources: [19]
   contract-integrity:

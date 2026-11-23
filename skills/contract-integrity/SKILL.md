@@ -19,3 +19,14 @@ content, persistence, identity, or reachability matters.
 Maintain a versioned baseline of accepted pre-existing failures. New failures
 must fail CI. Do not delete tests, weaken assertions, or replace real
 integration behavior with broad mocks merely to make the suite pass.
+
+Apply the same bidirectional check to any boundary with two independently
+maintained implementations, not only HTTP client/server: a frontend and
+backend validation pair for the same field, a write path and a read path for
+the same record, or a proxy that reshapes a payload in transit. Exercise both
+sides against the same fixture and assert they agree.
+
+Treat an error response coerced into a success-shaped empty state — `[]`,
+`undefined`, or a generic message swallowing the real error detail — as a
+contract violation. Add a negative-path test per consumer asserting the error
+renders as a visibly distinct state.

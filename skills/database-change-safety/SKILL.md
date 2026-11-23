@@ -17,3 +17,10 @@ analyze locking and rollback boundaries.
 
 Never suppress migration failures or silently skip rows that cannot be
 represented or reconciled.
+
+Guard every check-then-act sequence over shared state with `SELECT ... FOR
+UPDATE`, a conditional `UPDATE ... WHERE <precondition>` whose affected-row
+count is checked, or a unique constraint with retry — never a plain read
+followed by a later unconditional write. Release a distributed lock only
+after verifying ownership (a unique token compare-and-delete), never by an
+unconditional delete-by-key.

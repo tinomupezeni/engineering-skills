@@ -37,6 +37,13 @@ summary alone. The evidence must match the failure mode:
 If a required proof cannot run, report the work as unverified and name the
 blocker. Never convert missing evidence into a success-shaped fallback.
 
+A component is not done because it exists and compiles — a button, script, or
+config flag with no live caller is the same failure as declared-but-unrun
+tooling. Before claiming completion, trace the one path a real user or a real
+deploy would exercise and confirm it actually reaches the new code; a UI
+element with no attached handler or a route it points to, and a script that
+claims an effect it never performs, are defects, not placeholders.
+
 ## Routing
 
 Use `task-contract` for underspecified work, `agent-delegation` for handoffs,

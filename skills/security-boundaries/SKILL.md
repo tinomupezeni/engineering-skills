@@ -16,3 +16,10 @@ Preserve authorization context through queues, webhooks, and service calls.
 For payment or state-changing webhooks, verify the signature before parsing or
 mutating, isolate secrets per trust domain, enforce provider idempotency keys,
 protect against replay, retry delivery, and alert on stuck pending state.
+
+Every authorization predicate referenced above (role check, tenant scope,
+resource ownership) must have exactly one implementation that every layer and
+endpoint calls — never a re-derived boolean expression per call site. A new
+endpoint touching an already-covered resource must reuse the existing
+predicate; add a test that runs the same actor/resource fixtures through
+every path meant to enforce the rule and asserts they agree.

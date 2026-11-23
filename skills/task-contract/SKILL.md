@@ -23,3 +23,13 @@ real-device test, or external-provider verification.
 Split work when it changes independently deployable database, API, client,
 worker, external integration, or deployment contracts. Do not hide a
 cross-boundary initiative inside a vague single task.
+
+When a task introduces a primitive meant to replace an existing one (a
+role/capability model, a clock helper, a state machine, a UI action), the
+contract must require either migrating every existing call site in the same
+task or adding a CI-enforced ban on the superseded pattern with a dated
+exception list — "introduce the new thing" is not complete until the old one
+is gone or explicitly fenced. Acceptance criteria for any bounded/defaulted
+value must include the boundary case itself (zero, empty, min/max), not just
+the typical case, and a function with more than one distinct failure mode
+must return a tagged result rather than overload a single sentinel.
