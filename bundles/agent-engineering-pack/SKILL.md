@@ -5,7 +5,7 @@ description: Agent-focused bundle for bounded tasks, safe delegation, contract v
 
 # Agent Engineering Pack
 
-Apply `engineering-baseline`, `task-contract`, `agent-delegation`,
+Apply `engineering-baseline`, `pr-review`, `dev-log`, `task-contract`, `agent-delegation`,
 `contract-integrity`, and `issue-to-production` for agent-generated changes.
 
 The agent must state scope, dependencies, exact commands, target environment,

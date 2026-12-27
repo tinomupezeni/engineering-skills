@@ -18,6 +18,8 @@ All notable changes to this project are documented here.
   `task-contract` and `engineering-baseline` gain a generalized
   declared-but-not-wired ("Potemkin component") completion check and
   boundary-value/sentinel-exhaustiveness acceptance criteria.
+- Add `pr-review` and `dev-log`, built from about 180 defects found in real
+  reviews, and route to them from `engineering-baseline`.
 - `engineering-baseline` gains a "Done check": six numbered answers that end the
   completion message after files change (proof and coverage, seen to fail, real
   user action, same pattern elsewhere, what is running and committed, what was

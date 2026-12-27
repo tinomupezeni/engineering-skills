@@ -60,7 +60,9 @@ work is unverified; say so.
 
 ## Routing
 
-Use `task-contract` for underspecified work, `agent-delegation` for handoffs,
+Use `pr-review` for any pull request review or merge, `dev-log` whenever a
+defect, review, or decision must be recorded,
+`task-contract` for underspecified work, `agent-delegation` for handoffs,
 `issue-to-production` for defects, `contract-integrity` for producer/consumer
 changes, `deployment-truth` for releases, `database-change-safety` for schema
 or data changes, `configuration-parity` for environment values,

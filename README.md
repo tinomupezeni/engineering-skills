@@ -53,6 +53,8 @@ matched to the failure mode.
 | Skill | Use it when you need to... |
 | --- | --- |
 | `engineering-baseline` | classify work, bound scope, and define proof |
+| `pr-review` | find, prove, and act on real defects in a pull request |
+| `dev-log` | record defects, reviews, and decisions so they can be found and trusted |
 | `task-contract` | turn an ambiguous request into an executable contract |
 | `agent-delegation` | hand work to another agent with explicit evidence |
 | `contract-integrity` | keep routes, schemas, clients, fixtures, and tests aligned |

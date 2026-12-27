@@ -8,7 +8,8 @@ description: Production bundle combining baseline, issue, contract, deployment, 
 Install this bundle when an agent works on a deployed application or service.
 Apply the included skills together:
 
-`engineering-baseline`, `issue-to-production`, `contract-integrity`,
+`engineering-baseline`, `pr-review`, `dev-log`, `issue-to-production`,
+`contract-integrity`,
 `deployment-truth`, `database-change-safety`, `configuration-parity`,
 `observability-correctness`, `security-boundaries`.
 
