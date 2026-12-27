@@ -22,6 +22,12 @@ All notable changes to this project are documented here.
   completion message after files change (proof and coverage, seen to fail, real
   user action, same pattern elsewhere, what is running and committed, what was
   not verified).
+- Sync skills against the 2026-12-27 canonical guide update:
+  `issue-to-production` gains guard status and a stricter rule for `Resolved`;
+  `deployment-truth` gains proxy reload, digest comparison, safe image retention,
+  and shared-host rules; `agent-delegation` gains a list of agent failure habits;
+  `contract-integrity` requires checks to be seen to fail; `database-change-safety`,
+  `observability-correctness`, and `task-contract` gain matching evidence rules.
 - Add two new skills sourced from guides previously unmapped to any skill:
   `accessibility-usability` (design-token contrast/distinctness, error-state
   honesty, WCAG-level interaction rules) and `mobile-parity` (web/mobile

@@ -30,3 +30,16 @@ Treat an error response coerced into a success-shaped empty state — `[]`,
 `undefined`, or a generic message swallowing the real error detail — as a
 contract violation. Add a negative-path test per consumer asserting the error
 renders as a visibly distinct state.
+
+A check counts only after it has been seen to fail: break the subject, run the
+check, confirm it goes red, then restore the subject. Passing is the default
+result of a check that looks at nothing, so also require that:
+
+- the number of files, routes, or cases covered is asserted to be non-zero;
+- a test collection or import error fails the build;
+- a CI job exists and ran for every service the change touches;
+- CI installs the same locked versions that ship;
+- in a stacked series, each part passes alone.
+
+After resolving a merge conflict, review the result against both parents, not
+only the conflicted lines, and confirm that every edit was staged.

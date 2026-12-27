@@ -30,3 +30,24 @@ backend's own health endpoint. A frontend-only change still requires a
 rebuild and a served-asset identity check (content hash or build SHA in the
 HTML) against the source commit; a healthy backend does not prove the
 frontend bundle is current.
+
+Re-resolution settings alone are not proof: a proxy can keep the old address
+past its configured lifetime. Any deploy that recreates a proxied service must
+also validate and reload the proxy, then make the round-trip request.
+
+Tags, markers, and branch names are labels, not identity. Compare the digest of
+the artifact being promoted with the one verified on staging, and require a
+completion marker from remote scripts, since a truncated script can still exit
+zero. Diff the server against the repository before deploying; a fix that exists
+only on the server is lost on the next release. Keep live configuration outside
+the checkout, where a fresh checkout cannot delete it.
+
+Never delete images by age alone. Protect anything used by a container, running
+or stopped, and anything named by a live, idle, or rollback marker; refuse to
+prune if the markers cannot be read. On a shared host, never run a daemon-wide
+prune: list what else uses the host first.
+
+Use a literal loopback address such as `127.0.0.1` in container health checks,
+because `localhost` may resolve to an address the service does not listen on.
+Before relying on a health check or deploy gate, run it against a release that
+is broken on purpose and confirm that the deploy fails.

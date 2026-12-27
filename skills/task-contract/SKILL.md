@@ -18,7 +18,8 @@ Write a compact contract before implementation:
 
 Use observable Given/When/Then criteria. Name the strongest proof required:
 unit, integration/contract, migration rehearsal, staging smoke test,
-real-device test, or external-provider verification.
+real-device test, or external-provider verification. Each validation command must
+be able to fail and must report how much it covered.
 
 Split work when it changes independently deployable database, API, client,
 worker, external integration, or deployment contracts. Do not hide a

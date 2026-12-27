@@ -1,28 +1,28 @@
 version: 1
 canonical_repository: tinomupezeni/SOFTWARE-ENGINEER
 canonical_path: Principal_Engineer/engineering-guides
-generated_from_commit: 79107a89e7cb88ab0e0f02f0bb8ab12efb47ff49
+generated_from_commit: f16089253ab5f1ee4b1a0c4a9a23e07192f9bb34
 skills:
   engineering-baseline:
     sources: [19, 20, 16, 1]
   task-contract:
-    sources: [20, 1]
+    sources: [20, 1, 11]
   agent-delegation:
-    sources: [16, 7]
+    sources: [16, 7, 24]
   issue-to-production:
     sources: [19]
   contract-integrity:
     sources: [8, 11, 24]
   deployment-truth:
-    sources: [10, 18, 19]
+    sources: [10, 18, 19, 11, 27]
   database-change-safety:
-    sources: [6, 22]
+    sources: [6, 22, 11]
   configuration-parity:
     sources: [5b]
   distributed-consistency:
     sources: [22, 6]
   observability-correctness:
-    sources: [5a, 4, 19]
+    sources: [5a, 4, 19, 11]
   security-boundaries:
     sources: [7, 24]
   ai-behavioral-correctness:

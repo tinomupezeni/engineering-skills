@@ -16,3 +16,8 @@ traces.
 
 Test health checks, proxies, log parsers, and metric exporters independently.
 A broken observer produces an unverified state, never a default healthy result.
+
+An alert, health check, or backup check is unproven until it has been seen to
+fail. Set the exit code; do not only print a result for a person to read. For
+backups, check size and contents, alert when a run is missing, and restore one
+on a schedule: an upload that succeeds can still contain an empty file.

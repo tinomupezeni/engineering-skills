@@ -24,3 +24,9 @@ count is checked, or a unique constraint with retry — never a plain read
 followed by a later unconditional write. Release a distributed lock only
 after verifying ownership (a unique token compare-and-delete), never by an
 unconditional delete-by-key.
+
+Test queries and migrations on the same database engine as production; a
+different test engine hides type, locking, and formatting differences. Test
+`--dry-run` by asserting that row counts are unchanged for every table the
+command can touch, with each side-effecting flag enabled. Tools that write must
+refuse a target host they do not recognize.
