@@ -18,6 +18,10 @@ All notable changes to this project are documented here.
   `task-contract` and `engineering-baseline` gain a generalized
   declared-but-not-wired ("Potemkin component") completion check and
   boundary-value/sentinel-exhaustiveness acceptance criteria.
+- `engineering-baseline` gains a "Done check": six numbered answers that end the
+  completion message after files change (proof and coverage, seen to fail, real
+  user action, same pattern elsewhere, what is running and committed, what was
+  not verified).
 - Add two new skills sourced from guides previously unmapped to any skill:
   `accessibility-usability` (design-token contrast/distinctness, error-state
   honesty, WCAG-level interaction rules) and `mobile-parity` (web/mobile

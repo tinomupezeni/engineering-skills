@@ -44,6 +44,20 @@ deploy would exercise and confirm it actually reaches the new code; a UI
 element with no attached handler or a route it points to, and a script that
 claims an effect it never performs, are defects, not placeholders.
 
+## Before saying "done"
+
+After changing files, end the completion message with a line reading "Done check"
+and these six numbered answers, one short line each. A blank answer means the
+work is unverified; say so.
+
+1. What command or action proves it, and how many files, tests, or rows did it
+   cover? A check that covered nothing also passes.
+2. Did that check fail when the change was broken or absent?
+3. What real user action was performed end to end?
+4. Where else does this pattern exist, and what was searched?
+5. What is running now (commit or digest), and is every change committed?
+6. What was not verified?
+
 ## Routing
 
 Use `task-contract` for underspecified work, `agent-delegation` for handoffs,
